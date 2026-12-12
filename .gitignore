@@ -1,0 +1,5 @@
+/simulation/build/
+/results/
+/tmp/
+*.vvp
+*.vcd
